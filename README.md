@@ -14,7 +14,7 @@ tested, containerised and guard-railed, not demo scripts.
 <p>
 <a href="https://github.com/whereisnitish?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20Repos-00D9FF?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 <!-- TODO: point these two at your real profile/inbox, or delete them -->
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/whereisnitish"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=whereisnitish&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
